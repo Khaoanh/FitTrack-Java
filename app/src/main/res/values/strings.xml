@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FitTrack</string>
+    <string name="avatar_content_description">Ảnh đại diện</string>
+
+    <string name="login_title">Đăng nhập</string>
+    <string name="register_title">Tạo tài khoản</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Mật khẩu</string>
+    <string name="confirm_password_hint">Xác nhận mật khẩu</string>
+    <string name="login_button">Đăng nhập</string>
+    <string name="register_button">Đăng ký</string>
+    <string name="no_account_text">Chưa có tài khoản? Đăng ký ngay</string>
+    <string name="has_account_text">Đã có tài khoản? Đăng nhập</string>
+
+    <string name="onboarding_title">Thiết lập hồ sơ cá nhân</string>
+    <string name="name_hint">Họ và tên</string>
+    <string name="age_hint">Tuổi</string>
+    <string name="height_hint">Chiều cao (cm)</string>
+    <string name="weight_hint">Cân nặng (kg)</string>
+    <string name="save_profile_button">Lưu và bắt đầu</string>
+
+    <string name="nav_dashboard">Tổng quan</string>
+    <string name="nav_nutrition">Dinh dưỡng</string>
+    <string name="nav_workout">Luyện tập</string>
+    <string name="nav_progress">Tiến độ</string>
+    <string name="nav_profile">Hồ sơ</string>
+</resources>
