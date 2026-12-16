@@ -106,8 +106,4 @@ Chọn thiết bị ảo (Emulator API 26+) hoặc điện thoại thật → b�
 - Thêm mục "Thư viện bài tập mẫu" (danh sách tên bài tập gợi ý) để khỏi gõ tay
 - Backup dữ liệu lên Firestore (1 chiều, dùng WorkManager chạy nền) — chỉ làm nếu code chính đã ổn định
 
-## 7. Lưu ý khi báo cáo / bảo vệ
 
-- Giải thích rõ vì sao chọn **MVVM + Repository**: tách biệt UI (Fragment) khỏi logic dữ liệu (ViewModel) khỏi nguồn dữ liệu (Repository/Room) → dễ bảo trì, dễ test
-- Công thức BMR dùng **Mifflin-St Jeor** — công thức được khuyến nghị phổ biến nhất hiện nay (chính xác hơn Harris-Benedict cũ)
-- Nếu được hỏi "vì sao không sync cloud 2 chiều" → trả lời thẳng: đã cân nhắc, nhưng ưu tiên **chạy ổn định, không bug** hơn là nhồi tính năng vượt quá năng lực nhóm trong thời gian ngắn — đây là quyết định kỹ thuật có chủ đích, không phải thiếu sót.
